@@ -1,0 +1,265 @@
+=== Clean Linux build ===
+Ubuntu 22.04.2 LTS
+Docker Engine 29.1.3 (linux/amd64)
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 388B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/maven:3.9.16-eclipse-temurin-17
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/eclipse-temurin:17-jre-jammy
+#3 DONE 0.7s
+
+#2 [internal] load metadata for docker.io/library/maven:3.9.16-eclipse-temurin-17
+#2 DONE 0.7s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 93B done
+#4 DONE 0.0s
+
+#5 [stage-1 1/3] FROM docker.io/library/eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9
+#5 resolve docker.io/library/eclipse-temurin:17-jre-jammy@sha256:fd8fcfc0a08450cb9989b780d5c2d4e62d10d94bb7a0624e41d5431dc09fbaf9 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-1 2/3] WORKDIR /app
+#6 CACHED
+
+#7 [build 1/5] FROM docker.io/library/maven:3.9.16-eclipse-temurin-17@sha256:1a352420f7aba21f5ad08df31bab55f74c013fb491f1ae8ab1dd7ff9ed698584
+#7 resolve docker.io/library/maven:3.9.16-eclipse-temurin-17@sha256:1a352420f7aba21f5ad08df31bab55f74c013fb491f1ae8ab1dd7ff9ed698584 0.0s done
+#7 DONE 0.0s
+
+#8 [build 2/5] WORKDIR /workspace
+#8 CACHED
+
+#9 [internal] load build context
+#9 transferring context: 2.93kB 0.1s done
+#9 DONE 0.1s
+
+#10 [build 3/5] COPY pom.xml ./
+#10 DONE 0.0s
+
+#11 [build 4/5] COPY src/ src/
+#11 DONE 0.0s
+
+#12 [build 5/5] RUN mvn -B -ntp clean package
+#12 0.933 [INFO] Scanning for projects...
+#12 5.819 [INFO]
+#12 5.819 [INFO] -------------------------< ru.sortviz:sortviz >-------------------------
+#12 5.819 [INFO] Building SortViz 1.0.0
+#12 5.819 [INFO]   from pom.xml
+#12 5.820 [INFO] --------------------------------[ jar ]---------------------------------
+#12 13.78 [INFO]
+#12 13.78 [INFO] --- clean:3.4.1:clean (default-clean) @ sortviz ---
+#12 14.04 [INFO]
+#12 14.04 [INFO] --- resources:3.3.1:resources (default-resources) @ sortviz ---
+#12 15.66 [INFO] Copying 1 resource from src/main/resources to target/classes
+#12 15.67 [INFO] Copying 3 resources from src/main/resources to target/classes
+#12 15.67 [INFO]
+#12 15.67 [INFO] --- compiler:3.14.1:compile (default-compile) @ sortviz ---
+#12 17.46 [INFO] Recompiling the module because of changed source code.
+#12 17.47 [INFO] Compiling 11 source files with javac [debug parameters release 17] to target/classes
+#12 17.95 [INFO]
+#12 17.95 [INFO] --- resources:3.3.1:testResources (default-testResources) @ sortviz ---
+#12 17.95 [INFO] skip non existing resourceDirectory /workspace/src/test/resources
+#12 17.95 [INFO]
+#12 17.95 [INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ sortviz ---
+#12 17.96 [INFO] Recompiling the module because of changed dependency.
+#12 17.96 [INFO] Compiling 14 source files with javac [debug parameters release 17] to target/test-classes
+#12 18.22 [INFO]
+#12 18.22 [INFO] --- surefire:3.5.6:test (default-test) @ sortviz ---
+#12 19.96 [INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+#12 20.43 [INFO]
+#12 20.43 [INFO] -------------------------------------------------------
+#12 20.43 [INFO]  T E S T S
+#12 20.43 [INFO] -------------------------------------------------------
+#12 20.69 [INFO] Running ru.sortviz.web.SortControllerTest
+#12 20.75 [INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.063 s -- in ru.sortviz.web.SortControllerTest
+#12 20.76 [INFO] Running ru.sortviz.integration.SortVizApplicationIntegrationTest
+#12 21.72 [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.967 s -- in ru.sortviz.integration.SortVizApplicationIntegrationTest
+#12 21.72 [INFO] Running ru.sortviz.integration.SortApiIntegrationTest
+#12 22.04 [INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.319 s -- in ru.sortviz.integration.SortApiIntegrationTest
+#12 22.04 [INFO] Running ru.sortviz.service.SortServiceTest
+#12 22.10 [INFO] Tests run: 79, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in ru.sortviz.service.SortServiceTest
+#12 22.10 [INFO] Running ru.sortviz.model.SortRequestTest
+#12 22.11 [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in ru.sortviz.model.SortRequestTest
+#12 22.11 [INFO] Running ru.sortviz.model.SortResultTest
+#12 22.12 [INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in ru.sortviz.model.SortResultTest
+#12 22.12 [INFO] Running ru.sortviz.algorithm.SortTraceTest
+#12 22.14 [INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in ru.sortviz.algorithm.SortTraceTest
+#12 22.14 [INFO] Running ru.sortviz.algorithm.InsertionSortTest
+#12 22.15 [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.sortviz.algorithm.InsertionSortTest
+#12 22.15 [INFO] Running ru.sortviz.algorithm.QuickSortTest
+#12 22.15 [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.sortviz.algorithm.QuickSortTest
+#12 22.15 [INFO] Running ru.sortviz.algorithm.MergeSortTest
+#12 22.15 [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.sortviz.algorithm.MergeSortTest
+#12 22.15 [INFO] Running ru.sortviz.algorithm.BubbleSortTest
+#12 22.16 [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.sortviz.algorithm.BubbleSortTest
+#12 22.16 [INFO] Running ru.sortviz.algorithm.SelectionSortTest
+#12 22.16 [INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.sortviz.algorithm.SelectionSortTest
+#12 22.48 [INFO]
+#12 22.48 [INFO] Results:
+#12 22.48 [INFO]
+#12 22.48 [INFO] Tests run: 214, Failures: 0, Errors: 0, Skipped: 0
+#12 22.48 [INFO]
+#12 22.49 [INFO]
+#12 22.49 [INFO] --- jar:3.4.2:jar (default-jar) @ sortviz ---
+#12 24.77 [INFO] Building jar: /workspace/target/sortviz-1.0.0.jar
+#12 24.78 [INFO]
+#12 24.78 [INFO] --- spring-boot:3.5.16:repackage (repackage) @ sortviz ---
+#12 27.67 [INFO] Replacing main artifact /workspace/target/sortviz-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+#12 27.67 [INFO] The original artifact has been renamed to /workspace/target/sortviz-1.0.0.jar.original
+#12 27.67 [INFO] ------------------------------------------------------------------------
+#12 27.67 [INFO] BUILD SUCCESS
+#12 27.67 [INFO] ------------------------------------------------------------------------
+#12 27.67 [INFO] Total time:  26.745 s
+#12 27.67 [INFO] Finished at: 2026-12-03T18:59:44Z
+#12 27.67 [INFO] ------------------------------------------------------------------------
+#12 DONE 27.7s
+
+#13 [stage-1 3/3] COPY --from=build /workspace/target/sortviz-1.0.0.jar /app/sortviz.jar
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.3s done
+#14 exporting manifest sha256:092f5217c9888f7acfe5675a2e3e18f3649f3fab6326312bdfdfdad35d9d82e3 done
+#14 exporting config sha256:a0ed3489f25ef5ee5aad518bc8d8a2f6387e236d2e57212177c29709b8413c2a done
+#14 exporting attestation manifest sha256:afe526d654932d320084f64bd2ab501776d62c3978a7c717901df94a4ca2c3c5 0.0s done
+#14 exporting manifest list sha256:c2de3248d95f0ee907d20dd159224d6765e8dfc2423df6471779653ae86fc244 done
+#14 naming to docker.io/library/sortviz:1.0.0 done
+#14 unpacking to docker.io/library/sortviz:1.0.0 0.1s done
+#14 DONE 0.5s
+=== Separate JUnit run inside the build stage ===
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 388B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/maven:3.9.16-eclipse-temurin-17
+#2 DONE 0.2s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 93B done
+#3 DONE 0.0s
+
+#4 [build 1/5] FROM docker.io/library/maven:3.9.16-eclipse-temurin-17@sha256:1a352420f7aba21f5ad08df31bab55f74c013fb491f1ae8ab1dd7ff9ed698584
+#4 resolve docker.io/library/maven:3.9.16-eclipse-temurin-17@sha256:1a352420f7aba21f5ad08df31bab55f74c013fb491f1ae8ab1dd7ff9ed698584 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 2.93kB 0.1s done
+#5 DONE 0.1s
+
+#6 [build 2/5] WORKDIR /workspace
+#6 CACHED
+
+#7 [build 3/5] COPY pom.xml ./
+#7 CACHED
+
+#8 [build 4/5] COPY src/ src/
+#8 CACHED
+
+#9 [build 5/5] RUN mvn -B -ntp clean package
+#9 CACHED
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 1.2s done
+#10 exporting manifest sha256:809f21391f47e31dc3028d29d017b60ab967ca7c660e4ce2c3058a8d7c9a4e99 done
+#10 exporting config sha256:9c9228348b1fd223a2fd2333a82a19209e68672ca5e920e07c87ab73672f9c70 done
+#10 exporting attestation manifest sha256:ad08011cc16152f8220b42987eb095bc2bf30388d06a968b9810ec5a1d58fcc6 0.0s done
+#10 exporting manifest list sha256:fe262a6b325d0fa68b2d9e347ba86fbec3d2726571b6815fec4a3c8635d8f5b3 done
+#10 naming to docker.io/library/sortviz:build done
+#10 unpacking to docker.io/library/sortviz:build
+#10 unpacking to docker.io/library/sortviz:build 0.4s done
+#10 DONE 1.6s
+[INFO] Scanning for projects...
+[INFO]
+[INFO] -------------------------< ru.sortviz:sortviz >-------------------------
+[INFO] Building SortViz 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- resources:3.3.1:resources (default-resources) @ sortviz ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO]
+[INFO] --- compiler:3.14.1:compile (default-compile) @ sortviz ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ sortviz ---
+[INFO] skip non existing resourceDirectory /workspace/src/test/resources
+[INFO]
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ sortviz ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO]
+[INFO] --- surefire:3.5.6:test (default-test) @ sortviz ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ru.sortviz.web.SortControllerTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 s -- in ru.sortviz.web.SortControllerTest
+[INFO] Running ru.sortviz.integration.SortVizApplicationIntegrationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.951 s -- in ru.sortviz.integration.SortVizApplicationIntegrationTest
+[INFO] Running ru.sortviz.integration.SortApiIntegrationTest
+[INFO] Tests run: 33, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.327 s -- in ru.sortviz.integration.SortApiIntegrationTest
+[INFO] Running ru.sortviz.service.SortServiceTest
+[INFO] Tests run: 79, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 s -- in ru.sortviz.service.SortServiceTest
+[INFO] Running ru.sortviz.model.SortRequestTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in ru.sortviz.model.SortRequestTest
+[INFO] Running ru.sortviz.model.SortResultTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in ru.sortviz.model.SortResultTest
+[INFO] Running ru.sortviz.algorithm.SortTraceTest
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in ru.sortviz.algorithm.SortTraceTest
+[INFO] Running ru.sortviz.algorithm.InsertionSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in ru.sortviz.algorithm.InsertionSortTest
+[INFO] Running ru.sortviz.algorithm.QuickSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in ru.sortviz.algorithm.QuickSortTest
+[INFO] Running ru.sortviz.algorithm.MergeSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in ru.sortviz.algorithm.MergeSortTest
+[INFO] Running ru.sortviz.algorithm.BubbleSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in ru.sortviz.algorithm.BubbleSortTest
+[INFO] Running ru.sortviz.algorithm.SelectionSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in ru.sortviz.algorithm.SelectionSortTest
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 214, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.632 s
+[INFO] Finished at: 2026-12-03T18:59:51Z
+[INFO] ------------------------------------------------------------------------
+=== Runtime image contents ===
+Runtime user: 10001
+Runtime files:
+total 20652
+drwxr-xr-x 1 root root     4096 Dec  3 18:59 .
+drwxr-xr-x 1 root root     4096 Dec  3 18:59 ..
+-rw-r--r-- 1 root root 21136069 Dec  3 18:59 sortviz.jar
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+=== Default container port ===
+e27bf8f1d40d209267e878c5a21cba1f9282abf8343ef1f6f5e1b69bd31bdd90
+sortviz-practice-default Up 1 second 127.0.0.1:32769->8080/tcp
+GET http://127.0.0.1:32769/ -> HTTP 200, SortViz
+POST http://127.0.0.1:32769/api/sort -> HTTP 200, {"sorted":[1,2,3],"steps":[{"operation":"COMPARE","first":0,"second":1},{"operation":"SWAP","first":0,"second":1},{"operation":"COMPARE","first":1,"second":2},{"operation":"SWAP","first":1,"second":2},{"operation":"COMPARE","first":0,"second":1}],"metrics":{"comparisons":3,"swaps":2,"writes":0,"steps":5,"milliseconds":0.175327}}
+=== Overridden container port with command-line argument ===
+d4d5818101b817952cc7bfb29b11e78ffd8b2e6d4e7b0fd359a30864306ceef1
+sortviz-practice-9090 Up 1 second 8080/tcp, 127.0.0.1:32770->9090/tcp
+GET http://127.0.0.1:32770/ -> HTTP 200, SortViz
+POST http://127.0.0.1:32770/api/sort -> HTTP 200, {"sorted":[1,2,3],"steps":[{"operation":"COMPARE","first":0,"second":1},{"operation":"SWAP","first":0,"second":1},{"operation":"COMPARE","first":1,"second":2},{"operation":"SWAP","first":1,"second":2},{"operation":"COMPARE","first":0,"second":1}],"metrics":{"comparisons":3,"swaps":2,"writes":0,"steps":5,"milliseconds":0.161129}}
+Application arguments: ["-jar","/app/sortviz.jar","--server.port=9090"]
+=== Verification passed ===
+
+=== Browser check of the container from Windows ===
+Edge (158.0.4370.45): http://127.0.0.1:32771/ -> [1, 2, 3]; history rows: 1
